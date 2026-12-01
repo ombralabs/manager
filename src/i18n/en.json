@@ -46,7 +46,8 @@
   },
   "languages": {
     "ru": "Русский",
-    "en": "English"
+    "en": "English",
+    "native": "English"
   },
   "status": {
     "stopped": "Stopped",
@@ -2155,5 +2156,34 @@
     "migrationHint": "Enabling protection closes profile browsers and restarts Ombra. Enter your password and a new 2FA code to move profiles and the database into the encrypted vault. Keep the app open during migration.",
     "protecting": "Saving protection settings and restarting the app…",
     "enable": "Enable protection and restart"
+  },
+  "menu": {
+    "quit": "Quit Ombra",
+    "edit": "Edit",
+    "window": "Window",
+    "about": "About Ombra",
+    "hide": "Hide Ombra",
+    "hideOthers": "Hide Others",
+    "showAll": "Show All",
+    "undo": "Undo",
+    "redo": "Redo",
+    "cut": "Cut",
+    "copy": "Copy",
+    "paste": "Paste",
+    "selectAll": "Select All",
+    "minimize": "Minimize",
+    "closeWindow": "Close Window"
+  },
+  "templates": {
+    "googleSearch": {
+      "summary": "Search up to 20 Google result pages with CAPTCHA waiting. Set the depth in the parameters.",
+      "instructions": [
+        "Set keyword to the search phrase and url to the target domain or page address. Both are required. Matching ignores protocol, www, query and fragment; domain and path must match on a domain or path-segment boundary.",
+        "Create a copy, then a task for the selected profile. The workflow opens a new Google tab, types keyword and presses Enter.",
+        "Set page_limit to a search depth from 1 to 20 pages, default 20. The search checks all result links within this depth. Empty results close the new tab. No match or the last page ends the search.",
+        "A match opens the target site and scrolls down, then up. The workflow then clicks a random visible same-site HTTPS link, repeats scrolling and goes back. Downloads and recognizable service actions are excluded. If no eligible links exist, it finishes on the target page.",
+        "If Google shows CAPTCHA or consent, the workflow waits up to three minutes and resumes after the check. Let the profile’s built-in CAPTCHA handler finish or complete the check manually. Hidden background widgets do not stop the search. Other tabs are preserved and the browser stays open."
+      ]
+    }
   }
 }

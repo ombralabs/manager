@@ -6,6 +6,7 @@ import { mountWithApp } from '../test/mount'
 const api = vi.hoisted(() => ({ listAnnouncements: vi.fn(), openAnnouncement: vi.fn(async () => null) }))
 vi.mock('../api/core', () => ({ core: api }))
 import { useSecurityStore } from '../stores/security'
+import { i18n } from '../i18n'
 import AppBanners from './AppBanners.vue'
 enableAutoUnmount(afterEach)
 const campaign = (patch: Partial<Announcement> = {}): Announcement => ({ id: 'product', revision: '1', title: { ru: 'Внутренний продукт', en: 'Internal product' }, body: { ru: 'Описание продукта', en: 'Product description' }, action_label: { ru: 'Подробнее', en: 'Learn more' }, url: 'https://example.test/product', tone: 'promotion', dismissible: true, ...patch })
@@ -15,6 +16,14 @@ function mountBanners(securityNotice = false) {
   return { wrapper: mountWithApp(AppBanners, { props: { securityNotice }, global: { plugins: [router] } }), router }
 }
 describe('баннеры профилей', () => {
+  it('объявление без выбранного перевода показывается по-английски', async () => {
+    try {
+      i18n.global.locale.value = 'de'
+      const { wrapper } = mountBanners(); await flushPromises()
+      expect(wrapper.text()).toContain('Internal product')
+      expect(wrapper.text()).not.toContain('Внутренний продукт')
+    } finally { i18n.global.locale.value = 'ru' }
+  })
   it('скрытие сохраняется для ревизии, новая ревизия появляется снова', async () => {
     const first = mountBanners().wrapper; await flushPromises()
     await first.get('button[aria-label="Закрыть"]').trigger('click')

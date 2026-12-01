@@ -1,6 +1,6 @@
 /** Ответы и формы ядра (Rust: `src-tauri/src/app`, `supervisor`, `store`) в JSON. */
 
-export type Language = 'ru' | 'en'
+export type Language = string
 export type ProxyKind = 'http' | 'https' | 'socks5'
 export type FieldName =
   | 'os_version'

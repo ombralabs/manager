@@ -88,8 +88,12 @@ async fn cian_real_site() {
 
 #[test]
 fn bundled_library_templates_are_valid() {
-    for file in ["login-csv.json", "login-csv.en.json", "cian.json", "cian.en.json", "google-search.json", "google-search.en.json"] {
-        let source = std::fs::read_to_string(std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../tools/flows/examples").join(file)).unwrap();
+    let examples = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../tools/flows/examples");
+    for entry in std::fs::read_dir(examples).unwrap() {
+        let path = entry.unwrap().path();
+        if path.extension().is_none_or(|extension| extension != "json") { continue; }
+        let file = path.file_name().unwrap().to_string_lossy();
+        let source = std::fs::read_to_string(&path).unwrap();
         let flow = parse(&source).unwrap();
         let report = validate(&flow, &|_| None);
         assert!(report.errors.is_empty(), "{file}: {}", report.summary());

@@ -975,7 +975,7 @@ pub async fn import_engine(state: State<'_, AppState>, path: String) -> Result<E
 
 #[tauri::command]
 pub fn set_language(app: AppHandle, state: State<'_, AppState>, language: String) -> Result<(), CommandError> {
-    if !["ru", "en"].contains(&language.as_str()) { return Err(CommandError::new("Validation", "неизвестный язык интерфейса")); }
+    if !crate::i18n::supported(&language) { return Err(CommandError::new("Validation", "неизвестный язык интерфейса")); }
     if let Ok(core) = state.core() { core.set_language(&language)?; }
     else { crate::security::remember_language(&state.paths, &language); }
     crate::menu::install(&app, &language).map_err(|e| CommandError::new("Internal", e.to_string()))

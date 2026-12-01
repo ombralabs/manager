@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { flowTemplates, templateCategories } from './flowTemplates'
+import { LANGUAGES } from '../i18n'
 
 function executable(value: unknown): unknown {
   if (Array.isArray(value)) return value.map(executable)
@@ -28,6 +29,13 @@ describe('bundled templates', () => {
       expect(template.sources.en).not.toMatch(/"name":\s*"[^"]*[А-Яа-яЁё]/)
       expect(executable({ ...en, name: '' })).toEqual(executable({ ...ru, name: '' }))
       for (const parameter of en.variables) expect(parameter.description).not.toMatch(/[А-Яа-яЁё]/)
+      for (const language of LANGUAGES) {
+        const source = JSON.parse(template.sources[language]!)
+        expect(executable({ ...source, name: '' }), language).toEqual(executable({ ...ru, name: '' }))
+        expect(template.summary[language]?.trim(), language).toBeTruthy()
+        expect(template.instructions[language], language).toHaveLength(template.instructions.ru!.length)
+        if (language !== 'en') expect(source.name, language).not.toBe(en.name)
+      }
     }
   })
 })

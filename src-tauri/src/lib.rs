@@ -8,6 +8,7 @@ pub mod extensions;
 pub mod fingerprint;
 pub mod flow;
 pub mod humanize;
+pub mod i18n;
 pub mod lock;
 pub mod menu;
 pub mod network;

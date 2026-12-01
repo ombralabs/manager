@@ -95,12 +95,12 @@ impl<E: Engine> Core<E> {
             .get_setting(LANGUAGE_KEY)
             .ok()
             .flatten()
-            .filter(|l| l == "ru" || l == "en")
+            .filter(|language| crate::i18n::supported(language))
             .unwrap_or_else(|| "ru".into())
     }
 
     pub fn set_language(&self, language: &str) -> Result<(), CommandError> {
-        if language != "ru" && language != "en" {
+        if !crate::i18n::supported(language) {
             return Err(CommandError::new("Validation", format!("неизвестный язык интерфейса: {language}")));
         }
         self.store.set_setting(LANGUAGE_KEY, language)?;
