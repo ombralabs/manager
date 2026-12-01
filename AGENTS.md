@@ -31,3 +31,12 @@ Run the relevant checks locally before pushing:
 ## Releases
 
 - **Release titles use the version only.** Name each GitHub Release with just the version number (for example, `1.2.4`, without a product prefix or subtitle); the corresponding git tag uses `v<version>` (for example, `v1.2.4`).
+- **macOS release signing on the configured build host:** use the existing `Developer ID Application: Ivan Bokov (X97S4H544T)` identity by SHA-1 `42D7A1CDF53D45F2B0F97BBEE798C3C61652E3F2`. The keychain is `$HOME/Library/Keychains/login.keychain-db`; the saved notarytool profile is `ombra-notary`. No certificate export or Apple password is needed.
+  ```sh
+  APPLE_SIGNING_IDENTITY=42D7A1CDF53D45F2B0F97BBEE798C3C61652E3F2 \
+  OMBRA_NOTARY_PROFILE=ombra-notary \
+  OMBRA_NOTARY_KEYCHAIN="$HOME/Library/Keychains/login.keychain-db" \
+  npm run build:desktop -- darwin-arm64
+  ```
+  `security find-identity` can report zero identities on this host even when signing by this SHA-1 works. Verify actual signing before concluding the identity is missing. The release script requires Developer ID, hardened runtime, timestamp, Apple notarization, stapled tickets, and Gatekeeper checks for both the app and DMG (see [docs/BUILDING.md](docs/BUILDING.md)).
+- **Publishing desktop assets:** the tag-triggered `Desktop builds` workflow uploads unsigned preview artifacts. Use its Linux/Windows artifacts and replace its macOS artifacts with the locally signed and notarized files from the exact same tagged commit. Verify platform manifests, file sizes, and SHA-256 before publishing the release.
