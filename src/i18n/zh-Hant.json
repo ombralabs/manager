@@ -148,7 +148,7 @@
         "name_required": "沒有名字",
         "name_invalid": "無效名稱",
         "tags_invalid": "無效標籤",
-        "start_urls_invalid": "無效的開始選項卡",
+        "start_urls_invalid": "無效的開始分頁",
         "extra_args_invalid": "無效的啟動參數",
         "proxy_invalid": "無效代理",
         "group_invalid": "無效群組",
@@ -200,7 +200,7 @@
       "start": "啟動",
       "stop": "停止",
       "sync": "同步",
-      "syncNeedsTwo": "同步至少需要兩個運行配置文件",
+      "syncNeedsTwo": "同步至少需要兩個運行設定檔",
       "runFlow": "運行工作流程...",
       "move": "移至群組",
       "clone": "建立副本",
@@ -210,7 +210,7 @@
       "clear": "清除選擇"
     },
     "table": {
-      "selectAll": "選擇所有匹配的配置文件",
+      "selectAll": "選擇所有匹配的設定檔",
       "selectRow": "選擇設定檔“{name}”"
     },
     "gateway": {
@@ -337,12 +337,12 @@
       "errors": {
         "name": {
           "required": "輸入姓名",
-          "invalid": "名稱長度為 1 到 50 個字符",
+          "invalid": "名稱長度為 1 到 50 個字元",
           "taken": "具有此名稱的集合已存在",
           "reserved": "此名稱已由內置的“無擴展集”佔用"
         },
         "remark": {
-          "invalid": "註釋最多 500 個字符"
+          "invalid": "註釋最多 500 個字元"
         }
       }
     },
@@ -384,7 +384,7 @@
     "enabledCount": "{n} 已啟用",
     "profilesWithSet": "沒有設定檔使用擴展集 | {n} 個設定檔使用擴展集 | {n} 個設定檔使用擴展集",
     "infoAll": "沒有設定的設定檔使用所有啟用的擴充功能。具有集合的設定檔僅使用該集合的擴充功能。",
-    "infoSets": "集允許您為設定檔分配不同的擴展程序。沒有設置的設定檔使用所有啓用的擴展。",
+    "infoSets": "集允許您為設定檔分配不同的擴展程序。沒有設定的設定檔使用所有啓用的擴展。",
     "search": "搜尋",
     "searchPlaceholder": "擴充功能名稱",
     "filterLabel": "顯示",
@@ -414,8 +414,8 @@
   "automation": {
     "browserMode": {
       "title": "瀏覽器模式",
-      "window": "顯示瀏覽器窗口",
-      "headless": "不顯示瀏覽器窗口",
+      "window": "顯示瀏覽器視窗",
+      "headless": "不顯示瀏覽器視窗",
       "inherit": "使用工作流程設定：{mode}",
       "hint": "啟動瀏覽器時適用。已開啟的設定檔保持其目前模式。"
     },
@@ -435,8 +435,8 @@
       "proc_field": "提取字段",
       "proc_random": "隨機抽取",
       "web_new_tab": "新建分頁",
-      "web_close_tab": "關閉選項卡",
-      "web_close_other_tabs": "關閉其他選項卡",
+      "web_close_tab": "關閉分頁",
+      "web_close_other_tabs": "關閉其他分頁",
       "web_switch_tab": "切換標籤",
       "web_goto": "造訪網站",
       "web_reload": "重新整理網頁",
@@ -481,7 +481,7 @@
     },
     "groups": {
       "control": "工作流程控制",
-      "tabs": "選項卡和導航",
+      "tabs": "分頁和導航",
       "web": "頁面操作",
       "key": "鍵盤操作",
       "wait": "等待",
@@ -740,7 +740,7 @@
         "onError": "出錯時",
         "interrupt": "中斷",
         "skip": "跳過",
-        "afterTabs": "任務之後：選項卡",
+        "afterTabs": "任務之後：分頁",
         "clear": "關閉標籤頁並開啟一個空白標籤頁",
         "keep": "保留",
         "afterBrowser": "任務結束後：瀏覽器",
@@ -753,7 +753,7 @@
         "clearCache": "退出時清除快取",
         "group": "群組",
         "remark": "備注",
-        "clearHint": "所有開啟的選項卡都將關閉。將保留一個新的空白選項卡。",
+        "clearHint": "所有開啟的分頁都將關閉。將保留一個新的空白分頁。",
         "launchArgsHint": "每行輸入一個參數。"
       },
       "flowErrors": "工作流程錯誤",
@@ -1243,7 +1243,7 @@
   "editor": {
     "workspace": {
       "back": "返回設定檔",
-      "editing": "設定檔設置",
+      "editing": "設定檔設定",
       "creating": "創建設定檔",
       "draft": "設定檔尚未創建",
       "profileFields": "名稱、群組和標籤",
@@ -1260,7 +1260,7 @@
         "basic": "名稱、群組、標籤和平台帳戶憑證",
         "gateway": "設定檔連接、已儲存的代理程式和外部 IP 檢查",
         "fingerprint": "系統、硬體、網路設定和瀏覽器指紋保護",
-        "launch": "啟動選項卡、書籤、擴充功能和瀏覽器啟動設置",
+        "launch": "啟動分頁、書籤、擴充功能和瀏覽器啟動設定",
         "cookies": "匯入、匯出和清除已儲存設定檔的 cookie",
         "humanize": "自動化過程中的滑鼠、鍵盤和滾動行為",
         "captcha": "設定檔瀏覽器中的驗證碼檢測與處理",
@@ -1289,7 +1289,7 @@
     "saved": "設定檔已保存",
     "fixErrors": "修復表格中的錯誤",
     "tabs": {
-      "label": "設定檔設置分類",
+      "label": "設定檔設定分類",
       "basic": "常規",
       "fingerprint": "指紋",
       "gateway": "連接方式",
@@ -1339,7 +1339,7 @@
       "note": "備注",
       "group": "群組",
       "tags": "標籤",
-      "tagsHint": "輸入新增標籤； × 將其從設定檔中刪除",
+      "tagsHint": "按 Enter 新增標籤；點選 × 從設定檔移除標籤。",
       "platformDomain": "平台域",
       "platformDomainHint": "例如，amazon.com",
       "account": "平台帳號",
@@ -1389,7 +1389,7 @@
       "manual": "手動",
       "gatewayIp": "公用 IP",
       "ownIp": "這台計算機的 IP",
-      "noise": "Canvas、WebGL、音頻和 ClientRects 噪聲",
+      "noise": "Canvas、WebGL、音訊和 ClientRects 雜訊",
       "noiseText": "一項設定可以對 Canvas、WebGL、音訊和元素幾何資料進行微小更改。",
       "manualBadge": "手動",
       "manualBadgeHint": "返回自動選擇",
@@ -1470,7 +1470,7 @@
         "bad_domain": "無效域名",
         "no_name": "缺少 cookie 名稱",
         "bad_path": "無效路徑",
-        "control": "記錄中的控製字符",
+        "control": "記錄中的控製字元",
         "bad_expires": "失效日期無效",
         "unparsed": "輸入格式無效"
       },
@@ -1484,11 +1484,11 @@
       "extMissing": "已刪除集",
       "extNone": "該套件沒有擴展程序",
       "extHint": "在下一個設定檔開始時套用。集合在「擴充」畫面上設定。",
-      "tabsTitle": "選項卡",
-      "restoreTabs": "恢復上次會話的選項卡",
-      "restoreTabsHint": "瀏覽器重新開啟上次關閉時開啟的選項卡。",
-      "startUrls": "啟動時的選項卡",
-      "startUrlsHint": "每行輸入一個 URL。這些選項卡將與恢復的選項卡一起開啟。",
+      "tabsTitle": "分頁",
+      "restoreTabs": "恢復上次會話的分頁",
+      "restoreTabsHint": "瀏覽器重新開啟上次關閉時開啟的分頁。",
+      "startUrls": "啟動時的分頁",
+      "startUrlsHint": "每行輸入一個 URL。這些分頁將與恢復的分頁一起開啟。",
       "extraArgs": "附加啟動參數",
       "extraArgsHint": "每行輸入一個參數：--name=value。此處無法變更代理程式、設定檔資料夾、偵錯和指紋設定。",
       "bookmarks": "書籤",
@@ -1497,7 +1497,7 @@
       "bookmarkUrl": "地址",
       "addBookmark": "新增書籤",
       "removeBookmark": "刪除書籤“{title}”",
-      "bookmarkTitleError": "標題必須為 1 到 200 個字符",
+      "bookmarkTitleError": "標題必須為 1 到 200 個字元",
       "bookmarkUrlError": "位址必須以 http:// 或 https:// 開頭"
     },
     "humanize": {
@@ -1513,7 +1513,7 @@
       "blockInput": "自動化期間阻止手動輸入",
       "blockInputHint": "工作流程控制的分頁中將禁用手動輸入。當前活動分頁會以邊框標示。",
       "pasteKey": "自然輸入的鍵盤快速鍵",
-      "pasteKeyHint": "按下包含 Ctrl 或 Alt（macOS 上為 Control 或 Option）的快捷鍵，可同時按 Shift。按 Backspace 清除快捷鍵。不支持 Command 和 Windows 鍵。未設置快捷鍵時，可使用瀏覽器右鍵選單。",
+      "pasteKeyHint": "按下包含 Ctrl 或 Alt（macOS 上為 Control 或 Option）的快捷鍵，可同時按 Shift。按 Backspace 清除快捷鍵。不支持 Command 和 Windows 鍵。未設定快捷鍵時，可使用瀏覽器右鍵選單。",
       "pasteKeyNone": "無",
       "persona": "設定檔輸入樣式",
       "personaHint": "每個設定檔都有自己的打字和滑鼠移動節奏，在啟動之間保持不變。",
@@ -1521,7 +1521,7 @@
       "typing": "打字速度",
       "typingValue": "{n} 字元/分鐘",
       "typos": "打字錯誤",
-      "typosValue": "{n} % 的字符",
+      "typosValue": "{n} % 的字元",
       "dwell": "按鍵保持",
       "dwellValue": "{n} 毫秒",
       "mouse": "滑鼠移動",
@@ -1567,7 +1567,7 @@
       "byGateway": "根據公用 IP",
       "webrtc": "WebRTC",
       "noise": "雜訊",
-      "on": "開啓",
+      "on": "開啟",
       "off": "關閉",
       "gateway": "連接方式",
       "randomGateway": "首次啟動時將選擇一個隨機代理並將其固定到設定檔中。",
@@ -1768,7 +1768,7 @@
         "export": "未匯出任何內容 | 已匯出：{n} | 已匯出：{n}",
         "restore": "沒有恢復|恢復 {n} 設定檔 |恢復 {n} 設定檔",
         "purge": "沒有刪除 |永久刪除 {n} 設定檔 |永久刪除 {n} 設定檔",
-        "arrange": "未排列任何窗口 | 已排列 {n} 個窗口 | 已排列 {n} 個窗口",
+        "arrange": "未排列任何視窗 | 已排列 {n} 個視窗 | 已排列 {n} 個視窗",
         "extSet": "未分配擴展集 | 已為 {n} 個設定檔分配擴展集 | 已為 {n} 個設定檔分配擴展集"
       },
       "partial": {
@@ -1797,9 +1797,9 @@
       "group": "群組",
       "tags": "標籤",
       "note": "備注",
-      "startUrls": "啟動時的選項卡",
+      "startUrls": "啟動時的分頁",
       "startUrlsHint": "每行一個連結",
-      "restoreTabs": "恢復上次會話的選項卡",
+      "restoreTabs": "恢復上次會話的分頁",
       "extraArgs": "附加啟動參數",
       "extraArgsHint": "每行輸入一個參數：--name=value",
       "gateway": "連接方式",
@@ -1824,10 +1824,10 @@
       "proxyReset": "重置",
       "proxySet": "分配代理",
       "proxyResetHint": "重置：啟動時隨機選擇一個",
-      "startUrls": "啟動時的選項卡",
-      "startUrlsHint": "替換每個選定配置文件的選項卡；每行一個鏈接",
+      "startUrls": "啟動時的分頁",
+      "startUrlsHint": "替換每個選定設定檔的分頁；每行一個鏈接",
       "extraArgs": "附加啟動參數",
-      "extraArgsHint": "對於所有選定的配置文件，新參數將取代先前的參數。每行輸入一個參數。",
+      "extraArgsHint": "對於所有選定的設定檔，新參數將取代先前的參數。每行輸入一個參數。",
       "restoreTabs": "恢復標籤頁",
       "yes": "是的",
       "no": "否",
@@ -1854,9 +1854,9 @@
     "stopping": "停止…"
   },
   "toasts": {
-    "crashed": "配置文件“{name}”的浏览器因错误而停止",
+    "crashed": "設定檔“{name}”的瀏覽器因錯誤而停止",
     "crashedCode": "退出代碼：{code}",
-    "gatewayUnreachable": "配置文件“{name}”已暂停：代理没有响应",
+    "gatewayUnreachable": "設定檔“{name}”已暫停：代理沒有響應",
     "gatewayUnreachableText": "該設定檔的網路連線已暫停。將不會使用直接連接。當代理連線恢復時，工作將恢復。",
     "gatewayReplaced": "已取代設定檔“{name}”的代理",
     "gatewayReplacedText": "之前的代理已被禁用、正在使用或不可用。另一個代理程式已指派給該設定檔。"
@@ -1883,14 +1883,14 @@
     "LicenseKeyInvalid": "許可證密鑰格式無效",
     "BrowserAccessRequired": "舊版瀏覽器需要許可證金鑰。更新瀏覽器即可無需金鑰使用。",
     "BrowserAccessInvalid": "舊版瀏覽器拒絕了該金鑰。更新瀏覽器即可無需金鑰使用。",
-    "FreeDeviceBound": "舊版瀏覽器強制執行設備綁定。更新浏览器以在没有该绑定的情况下工作。",
+    "FreeDeviceBound": "舊版瀏覽器強制執行設備綁定。更新瀏覽器以在沒有該綁定的情況下工作。",
     "FreeDeviceBoundAccount": "舊版瀏覽器將裝置連結到 {account}。更新瀏覽器以無需設備綁定即可工作。",
     "DeviceIdentityUnavailable": "舊版瀏覽器需要系統 ID。更新瀏覽器即可無需系統 ID 使用。",
     "ProfileRunning": "首先停止設定檔",
     "ProfileLocked": "配置檔案資料夾被另一個進程使用",
     "EngineMissing": "瀏覽器未安裝。在「設定」→「瀏覽器」中下載。",
     "EngineInstall": "無法安裝瀏覽器",
-    "EngineBusy": "首先停止所有配置文件",
+    "EngineBusy": "首先停止所有設定檔",
     "EngineUpdateUnavailable": "無法取得瀏覽器更新。檢查您的連線並重試。",
     "EngineUpdateInvalid": "無法驗證瀏覽器更新的真實性。稍後再試。",
     "EngineUpdateIncompatible": "更新 Ombra 應用程式以使用此瀏覽器版本。",
@@ -1898,7 +1898,7 @@
     "EngineUpdateCancelled": "下載已取消。",
     "EngineUpdateBusy": "等待目前瀏覽器操作完成。",
     "Engine": "瀏覽器錯誤",
-    "NoProxy": "該配置文件沒有代理 - 在“連接”選項卡上設置它",
+    "NoProxy": "該設定檔沒有代理 - 在“連接”分頁上設定它",
     "NoFreeProxy": "沒有空閒且已啓用的代理",
     "ProxyInUse": "代理由正在運行的設定檔使用",
     "ProxyUnavailable": "代理不可用",
@@ -1928,7 +1928,7 @@
     "Validation": "檢查表單字段",
     "Fingerprint": "無法產生指紋",
     "SecurityCredentials": "密碼或驗證碼不正確。使用來自身份驗證器的新程式碼。",
-    "SecurityConfigured": "保護已設置。解鎖您的設定檔。",
+    "SecurityConfigured": "保護已設定。解鎖您的設定檔。",
     "SecurityUnsupported": "加密的設定檔儲存目前僅在 macOS 上可用。",
     "SecurityStorage": "無法開啟加密儲存。檢查對資料資料夾的存取並確保密鑰檔案存在。",
     "SecurityBusy": "上一次會話仍在關閉中。請在幾秒後重試。",
@@ -1937,7 +1937,7 @@
     "SecurityRequired": "首先設定本地設定檔保護。",
     "SecurityRateLimited": "失敗的嘗試太多了。請等待後再重試。",
     "SecurityDevice": "該設備密鑰不可用。使用您的密碼和恢復代碼。",
-    "SecurityLocked": "請在 Ombra 窗口中輸入密碼和 2FA 驗證碼以解鎖設定檔。",
+    "SecurityLocked": "請在 Ombra 視窗中輸入密碼和 2FA 驗證碼以解鎖設定檔。",
     "SecurityExpired": "設定已過期。重新開始。",
     "SecurityPassword": "密碼必須包含至少 12 個字元。",
     "AccountUnavailable": "登入服務暫時無法使用。稍後再試。",
@@ -1980,17 +1980,17 @@
       },
       "totp": {
         "invalid": "2FA 金鑰：僅允許字母 A–Z 和數字 2–7（Base32）",
-        "required": "尚未設置 2FA 金鑰"
+        "required": "尚未設定 2FA 金鑰"
       },
       "count": {
         "out_of_range": "從 1 到 1000"
       },
       "prefix": {
         "required": "輸入共享名稱前綴",
-        "too_long": "名称（包括号码）不得超过 100 个字符"
+        "too_long": "名稱（包括號碼）不得超過 100 個字元"
       },
       "tags": {
-        "invalid": "标签最多 30 个字符"
+        "invalid": "標籤最多 30 個字元"
       },
       "group_id": {
         "invalid": "找不到組"
@@ -2007,10 +2007,10 @@
         "busy": "該連接埠被另一個程式使用"
       },
       "click_delay": {
-        "out_of_range": "从 0 到 10000 毫秒，“from”不高于“to”"
+        "out_of_range": "從 0 到 10000 毫秒，“from”不高於“to”"
       },
       "typing_delay": {
-        "out_of_range": "从 0 到 10000 毫秒，“from”不高于“to”"
+        "out_of_range": "從 0 到 10000 毫秒，“from”不高於“to”"
       },
       "require_key": {
         "invalid": "請先啓用 API 金鑰"
@@ -2024,18 +2024,18 @@
       "location": {
         "lat": {
           "required": "輸入緯度",
-          "invalid": "纬度必须是 -90 到 90 之间的数字"
+          "invalid": "緯度必須是 -90 到 90 之間的數字"
         },
         "lon": {
           "required": "輸入經度",
-          "invalid": "经度必须是 -180 到 180 之间的数字"
+          "invalid": "經度必須是 -180 到 180 之間的數字"
         }
       },
       "storage_quota_mb": {
         "out_of_range": "MB 的整數，至少 1"
       },
       "seed": {
-        "out_of_range": "0 到 4294967295 之间的整数"
+        "out_of_range": "0 到 4294967295 之間的整數"
       }
     }
   },
@@ -2044,8 +2044,8 @@
     "masterHint": "停止主控設定檔會關閉所有跟隨瀏覽器",
     "launch": {
       "title": "選擇主設定檔",
-      "description": "其他浏览器将遵循所选主浏览器的选项卡和操作。",
-      "warning": "选定的运行配置文件将重新启动。開啟選項卡，未儲存的輸入將關閉。会话以干净的选项卡开始；保存的启动设置保持不变。",
+      "description": "其他瀏覽器將遵循所選主瀏覽器的分頁和操作。",
+      "warning": "選定的運行設定檔將重新啟動。開啟分頁，未儲存的輸入將關閉。會話以乾淨的分頁開始；保存的啟動設定保持不變。",
       "choose": "主控設定檔",
       "confirm": "啟動同步會話"
     },
@@ -2057,13 +2057,13 @@
     "groupAll": "所有組",
     "groupNone": "無組",
     "empty": "無運行設定檔",
-    "emptyHint": "启动至少两个配置文件以将输入从一个窗口重播到其他窗口。",
+    "emptyHint": "啟動至少兩個設定檔以將輸入從一個視窗重播到其他視窗。",
     "makeMain": "設為主控",
     "show": "顯示",
     "release": "暫停同步",
     "resume": "恢復同步",
     "openLikeMain": "開啟主視窗頁面",
-    "plain": "重复有延迟的动作，没有自然的输入模拟",
+    "plain": "重複有延遲的動作，沒有自然的輸入模擬",
     "mode": {
       "full_copy": "完整副本",
       "varied": "有變化"
@@ -2072,30 +2072,30 @@
       "main": "主要",
       "synced": "同步",
       "paused": "暫停：{reason}",
-      "dropped": "与同步断开：{reason}"
+      "dropped": "與同步斷開：{reason}"
     },
     "reason": {
       "element": "所選點處有不同的元素：{detail}",
       "focus": "輸入被定向到不同的字段",
-      "page_error": "有错误的页面：{detail}",
+      "page_error": "有錯誤的頁面：{detail}",
       "failed": "操作失敗：{detail}",
-      "no_tab": "沒有這樣的選項卡",
+      "no_tab": "沒有這樣的分頁",
       "no_dialog": "頁面對話方塊未開啟",
       "no_option": "未選擇清單選項：{detail}",
       "file": "手動選擇文件",
       "released": "同步已手動暫停",
       "dialog": "打開了一個附加對話框 - 手動關閉它",
-      "closed": "窗口已關閉"
+      "closed": "視窗已關閉"
     },
     "card": {
       "title": "重複動作",
       "mode": "模式",
       "modeHint": {
         "full_copy": "選定的視窗完全重複主視窗的操作。自然輸入模擬已停用。",
-        "varied": "选定的窗口以随机延迟和自然的指针移动重复主窗口的操作。"
+        "varied": "選定的視窗以隨機延遲和自然的指針移動重複主視窗的操作。"
       },
-      "captcha": "每个配置文件处理自己的 CAPTCHA。求解选项卡中的输入暂停；其他选项卡继续。释放一个窗口以手动解决失败的挑战，然后恢复。",
-      "nextStart": "模式、操作和延迟更改将在下次同步开始时应用。",
+      "captcha": "每個設定檔各自處理 CAPTCHA。解答中的分頁會暫停輸入，其他分頁繼續執行。若解答失敗，請暫停該視窗的同步以手動完成驗證，之後再恢復同步。",
+      "nextStart": "模式、操作和延遲更改將在下次同步開始時應用。",
       "repeat": "重播什麼",
       "clicks": "滑鼠點擊",
       "typing": "打字",
@@ -2117,13 +2117,13 @@
     "reauthCode": "身分驗證器驗證碼或恢復碼",
     "recoveredHint": "您使用恢復代碼登入。如果您無法存取先前的身份驗證器，請立即更換。在接下來的五分鐘內，再次輸入密碼即可開始替換。",
     "migrationPending": "設定不完整",
-    "migrationPendingHint": "您的密碼和 2FA 已設置，但資料遷移尚未完成。解鎖設定檔以恢復遷移。在完成之前，設定檔將保持不可用。",
+    "migrationPendingHint": "您的密碼和 2FA 已設定，但資料遷移尚未完成。解鎖設定檔以恢復遷移。在完成之前，設定檔將保持不可用。",
     "title": "本機加密存儲",
     "bannerTitle": "啟用本機設定檔保護",
     "bannerText": "開啟設定檔需要單獨的密碼和來自身份驗證器應用程式的驗證碼。資料將被加密儲存。",
-    "configure": "設置設定檔保護",
+    "configure": "設定設定檔保護",
     "enabled": "設定檔保護已啟用",
-    "setupTitle": "設置設定檔保護",
+    "setupTitle": "設定設定檔保護",
     "setupHint": "使用密碼和驗證碼保護設定檔。設定是可選的：無需 2FA 即可使用所有應用程式功能。",
     "lockedTitle": "設定檔已鎖定",
     "unlockHint": "輸入您的密碼和 2FA 代碼。驗證持續到應用程式關閉為止。",
@@ -2148,7 +2148,7 @@
     "recoveryStep": "恢復",
     "scanHint": "掃描身份驗證器應用程式中的二維碼或手動新增金鑰。然後輸入它產生的六位數代碼。",
     "qrAlt": "用於將 Ombra 新增至您的身份驗證器的二維碼",
-    "manualKey": "手動設置金鑰",
+    "manualKey": "手動設定金鑰",
     "verify": "驗證代碼",
     "recoveryHint": "將這些代碼保存在與該電腦不同的地方。每個代碼替換2FA驗證一次；仍然需要您的密碼。更改密碼或身份驗證器會使先前的恢復代碼失效。",
     "copyRecovery": "複製恢復驗證碼",
@@ -2160,7 +2160,7 @@
   "menu": {
     "quit": "結束 Ombra",
     "edit": "編輯",
-    "window": "窗口",
+    "window": "視窗",
     "about": "關於 Ombra",
     "hide": "隱藏 Ombra",
     "hideOthers": "隱藏其他應用程式",
@@ -2179,10 +2179,10 @@
       "summary": "搜尋最多 20 個 Google 結果頁，並等待 CAPTCHA。在參數中設定深度。",
       "instructions": [
         "將 keyword 設定為搜尋片語，並將 url 設定為目標網域或頁面位址。兩者都是必需的。匹配忽略協定、www、查詢和片段；域和路徑必須在域或路徑段邊界上匹配。",
-        "建立副本，然後為所選設定檔建立任務。此工作流程將開啟一個新的 Google 選項卡，鍵入 keyword 並按 Enter 鍵。",
+        "建立副本，然後為所選設定檔建立任務。此工作流程將開啟一個新的 Google 分頁，鍵入 keyword 並按 Enter 鍵。",
         "將 page_limit 設定為 1 到 20 頁的搜尋深度，預設為 20。搜尋將檢查此深度內的所有結果連結。空結果關閉新分頁。沒有匹配項或最後一頁結束搜尋。",
         "匹配項會開啟目標網站並向下捲動，然後向上捲動。然後，工作流程點擊隨機可見的相同網站 HTTPS 鏈接，重複滾動並返回。下載和可識別的服務操作不包括在內。如果不存在符合條件的鏈接，則會在目標頁面上完成。",
-        "如果 Google 顯示 CAPTCHA 或同意，工作流程將等待最多三分鐘，並在檢查後恢復。讓設定檔的內建 CAPTCHA 處理程序完成或手動完成檢查。隱藏的背景小工具不會停止搜尋。其他選項卡將被保留，瀏覽器將保持開啟。"
+        "如果 Google 顯示 CAPTCHA 或同意，工作流程將等待最多三分鐘，並在檢查後恢復。讓設定檔的內建 CAPTCHA 處理程序完成或手動完成檢查。隱藏的背景小工具不會停止搜尋。其他分頁將被保留，瀏覽器將保持開啟。"
       ]
     }
   }

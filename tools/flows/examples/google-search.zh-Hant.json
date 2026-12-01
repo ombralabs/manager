@@ -1074,7 +1074,7 @@
     {
       "id": "follow_click",
       "op": "web.click",
-      "description": "单击选定的链接",
+      "description": "點擊選取的連結",
       "config": {
         "target": {
           "by": "css",
@@ -1221,7 +1221,7 @@
     {
       "id": "back",
       "op": "web.back",
-      "description": "返回目标页面",
+      "description": "返回目標頁面",
       "config": {},
       "pos": [
         300,
