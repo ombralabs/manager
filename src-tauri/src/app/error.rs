@@ -198,9 +198,7 @@ mod tests {
 
     #[test]
     fn every_error_code_is_translated() {
-        let dictionaries =
-            [("ru", include_str!("../../../src/i18n/ru.json")), ("en", include_str!("../../../src/i18n/en.json"))];
-        for (language, text) in dictionaries {
+        for (language, text) in crate::i18n::DICTIONARIES {
             let dictionary: serde_json::Value = serde_json::from_str(text).unwrap();
             for code in ERROR_CODES {
                 assert!(dictionary["errors"][code].is_string(), "нет перевода errors.{code} в {language}.json");

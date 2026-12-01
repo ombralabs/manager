@@ -377,8 +377,42 @@ async fn language_and_engine_settings() {
     assert_eq!(e.core.language(), "ru");
     e.core.set_language("en").unwrap();
     assert_eq!(e.core.app_info().language, "en");
-    assert_eq!(e.core.set_language("de").unwrap_err().code, "Validation");
+    assert_eq!(e.core.set_language("xx-Unknown").unwrap_err().code, "Validation");
     assert_eq!(e.core.app_info().engine.unwrap().version, crate::supervisor::test_engine::VERSION);
+}
+
+#[test]
+fn bundled_languages_survive_restart_and_reject_unknown() {
+    let dir = tempfile::tempdir().unwrap();
+    let paths = Paths::new(dir.path());
+    let mut core = open_default(paths.clone(), Arc::new(|_| {})).unwrap();
+    for entry in std::fs::read_dir(concat!(env!("CARGO_MANIFEST_DIR"), "/../src/i18n")).unwrap() {
+        let path = entry.unwrap().path();
+        if path.extension().is_none_or(|extension| extension != "json") { continue; }
+        let language = path.file_stem().unwrap().to_str().unwrap();
+        core.set_language(language).unwrap();
+        assert_eq!(core.app_info().language, language);
+        assert_eq!(crate::security::boot_language(&paths), language);
+        assert_eq!(core.set_language("xx-Unknown").unwrap_err().code, "Validation");
+        crate::security::remember_language(&paths, "xx-Unknown");
+        assert_eq!(core.language(), language);
+        assert_eq!(crate::security::boot_language(&paths), language);
+        core.store.set_setting(LANGUAGE_KEY, "xx-Unknown").unwrap();
+        assert_eq!(core.language(), "ru");
+        drop(core);
+        core = open_default(paths.clone(), Arc::new(|_| {})).unwrap();
+        assert_eq!(core.app_info().language, language, "ui.json restores {language} over an invalid database setting");
+    }
+}
+
+#[test]
+fn unknown_startup_language_falls_back_to_russian() {
+    let dir = tempfile::tempdir().unwrap();
+    let paths = Paths::new(dir.path());
+    std::fs::write(paths.root().join("ui.json"), r#"{"language":"xx-Unknown"}"#).unwrap();
+    assert_eq!(crate::security::boot_language(&paths), "ru");
+    let core = open_default(paths, Arc::new(|_| {})).unwrap();
+    assert_eq!(core.app_info().language, "ru");
 }
 
 #[tokio::test]

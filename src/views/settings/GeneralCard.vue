@@ -3,14 +3,14 @@ import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import type { Language } from '../../api/types'
 import UiSelect from '../../components/UiSelect.vue'
-import { LANGUAGES } from '../../i18n'
+import { LANGUAGES, messages } from '../../i18n'
 import { notify } from '../../lib/notify'
 import { useAppStore } from '../../stores/app'
 import { useSettingsSaveStore } from '../../stores/settingsSave'
 const { t } = useI18n()
 const app = useAppStore()
 const saves = useSettingsSaveStore()
-const languages = computed(() => LANGUAGES.map((value) => ({ value, label: t(`languages.${value}`) })))
+const languages = LANGUAGES.map((value) => ({ value, label: messages[value]!.languages.native }))
 const language = computed({
   get: () => app.info?.language ?? 'ru',
   set: (value: string) => {

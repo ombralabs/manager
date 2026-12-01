@@ -326,12 +326,12 @@ pub fn boot_language(paths: &Paths) -> String {
         let mut bytes = vec![];
         fs::File::open(paths.root().join("ui.json")).ok()?.take(4096).read_to_end(&mut bytes).ok()?;
         let value: serde_json::Value = serde_json::from_slice(&bytes).ok()?;
-        value.get("language")?.as_str().filter(|language| ["ru", "en"].contains(language)).map(String::from)
+        value.get("language")?.as_str().filter(|language| crate::i18n::supported(language)).map(String::from)
     };
     read().unwrap_or_else(|| "ru".into())
 }
 pub fn remember_language(paths: &Paths, language: &str) {
-    if ["ru", "en"].contains(&language) {
+    if crate::i18n::supported(language) {
         let _ = volume::atomic_json(&paths.root().join("ui.json"), &serde_json::json!({ "language": language }));
     }
 }

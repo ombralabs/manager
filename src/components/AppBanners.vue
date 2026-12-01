@@ -30,7 +30,7 @@ function dismiss(campaign: Announcement) {
   dismissed.value.add(key(campaign))
   try { localStorage.setItem(key(campaign), '1') } catch { /* Скрываем в текущем сеансе. */ }
 }
-const copy = (value: { ru: string; en: string }) => locale.value === 'en' ? value.en : value.ru
+const copy = (value: { ru: string; en: string }) => locale.value === 'ru' ? value.ru : value.en
 </script>
 
 <template>

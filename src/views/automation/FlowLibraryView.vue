@@ -21,7 +21,7 @@ const page = ref<HTMLElement>()
 const importing = ref(false)
 const values = ref<Record<string, string | boolean>>({})
 const errors = ref<Record<string, string>>({})
-const language = computed(() => locale.value === 'en' ? 'en' : 'ru')
+const language = locale
 const templates = computed(() => flowTemplates.map(template => ({
   ...template, flow: JSON.parse(template.sources[language.value]) as FlowDoc,
   summary: template.summary[language.value], instructions: template.instructions[language.value],
