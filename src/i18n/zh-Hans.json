@@ -1339,7 +1339,7 @@
       "note": "备注",
       "group": "分组",
       "tags": "标签",
-      "tagsHint": "输入添加标签； × 将其从配置文件中删除",
+      "tagsHint": "按 Enter 添加标签；点击 × 从配置文件中移除标签。",
       "platformDomain": "平台域",
       "platformDomainHint": "例如，amazon.com",
       "account": "平台账号",
