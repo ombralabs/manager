@@ -1,4 +1,4 @@
-import { flushPromises } from '@vue/test-utils'
+import { enableAutoUnmount, flushPromises } from '@vue/test-utils'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { createMemoryHistory, createRouter } from 'vue-router'
 import type { BatchSummary, TaskRow, TaskDetails } from '../../api/types'
@@ -22,6 +22,8 @@ vi.mock('../../api/core', () => ({ core: api, events: {} }))
 vi.mock('../../api/dialogs', () => ({ pickTableFile: vi.fn() }))
 
 import TasksView from './TasksView.vue'
+
+enableAutoUnmount(afterEach)
 
 const batch = (patch: Partial<BatchSummary>): BatchSummary => ({
   id: 1, started_at: 1_700_000_000, finished_at: null, total: 10, queued: 0, waiting: 0, running: 0, done: 0,
